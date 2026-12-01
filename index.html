@@ -3,71 +3,255 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kodings AS – apper for læring</title>
-<meta name="description" content="Kodings AS lager apper som gjør læring enklere og morsommere. Utvikler av Gloseklar.">
+<title>Kodings AS – IT-selskap for apper, web og automatisering</title>
+<meta name="description" content="Kodings AS er et norsk IT-selskap som utvikler apper, nettløsninger og smarte verktøy – enkle å bruke og med personvern i fokus.">
 <link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://kodings.no/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kodings AS">
+<meta property="og:title" content="Kodings AS – IT-selskap for apper, web og automatisering">
+<meta property="og:description" content="Vi utvikler apper, nettløsninger og smarte verktøy – enkle å bruke og med personvern i fokus.">
+<meta property="og:url" content="https://kodings.no/">
+<meta property="og:image" content="https://kodings.no/og-bilde.png">
+<meta property="og:locale" content="nb_NO">
+<meta name="theme-color" content="#161B2D">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Kodings AS","url":"https://kodings.no/","logo":"https://kodings.no/kodings-ikon.png","email":"post@kodings.no","taxID":"935903815","identifier":{"@type":"PropertyValue","propertyID":"Organisasjonsnummer","value":"935903815"}}
+</script>
 <style>
-  :root { --bg:#F6F7F9; --card:#fff; --text:#111827; --muted:#6B7280; --primary:#2F5BEA; --border:#E5E7EB; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-  header, main, footer { max-width: 880px; margin: 0 auto; padding: 0 20px; }
-  header { display:flex; align-items:center; justify-content:space-between; padding-top:22px; }
-  .logo { font-weight:900; font-size:1.25rem; letter-spacing:-.3px; color:var(--text); text-decoration:none; }
-  .logo span { color:var(--primary); }
-  nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-weight:600; }
-  nav a:hover { color:var(--primary); }
-  .hero { padding: 64px 0 36px; }
-  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height:1.15; margin:0 0 12px; letter-spacing:-.5px; }
-  .hero p { font-size:1.15rem; color:var(--muted); max-width: 620px; margin:0; }
-  .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; display:flex; gap:20px; align-items:center; text-decoration:none; color:inherit; transition: box-shadow .15s, transform .15s; }
-  .card:hover { box-shadow:0 10px 30px rgba(15,23,42,.08); transform: translateY(-2px); }
-  .card img { width:84px; height:84px; border-radius:20px; flex-shrink:0; }
-  .card h2 { margin:0 0 4px; font-size:1.35rem; }
-  .card p { margin:0; color:var(--muted); }
-  .tag { display:inline-block; margin-top:8px; font-size:.85rem; font-weight:700; color:var(--primary); background:#E8EEFD; padding:3px 10px; border-radius:999px; }
-  h3 { margin: 44px 0 10px; font-size:1.1rem; }
-  .info { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:20px 24px; }
-  .info dl { display:grid; grid-template-columns: max-content 1fr; gap:6px 18px; margin:0; }
-  .info dt { color:var(--muted); }
-  .info dd { margin:0; font-weight:600; }
-  a { color:var(--primary); }
-  footer { color:var(--muted); font-size:.9rem; padding-top:48px; padding-bottom:40px; }
+  :root{
+    --bg:#F6F7F9; --card:#fff; --text:#161B2D; --muted:#5F6878; --primary:#335CE8; --primary-dark:#2347C4;
+    --soft:#E8EEFD; --border:#E5E7EB; --navy:#161B2D;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--primary)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* Header */
+  .top{position:sticky;top:0;z-index:10;background:rgba(246,247,249,.85);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid transparent}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;letter-spacing:-.3px;color:var(--text);text-decoration:none}
+  .logo img{width:34px;height:34px;border-radius:9px}
+  .logo b{font-weight:800}
+  .logo span{color:var(--primary)}
+  nav{display:flex;align-items:center;gap:26px}
+  nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}
+  nav a:hover{color:var(--text)}
+  nav .cta{color:#fff;background:var(--navy);padding:9px 16px;border-radius:10px}
+  nav .cta:hover{color:#fff;background:#262D47}
+  @media (max-width:640px){ nav a:not(.cta){display:none} }
+
+  /* Hero */
+  .hero{padding:84px 0 72px;position:relative;overflow:hidden}
+  .hero .eyebrow{display:inline-block;font-weight:700;font-size:.85rem;color:var(--primary);background:var(--soft);padding:5px 12px;border-radius:999px;margin-bottom:18px}
+  .hero h1{font-size:clamp(2.3rem,5.6vw,3.9rem);line-height:1.08;letter-spacing:-1.2px;margin:0 0 18px;max-width:800px}
+  .hero h1 em{font-style:normal;color:var(--primary)}
+  .hero p{font-size:1.2rem;color:var(--muted);max-width:620px;margin:0 0 30px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.primary{background:var(--primary);color:#fff}
+  .btn.primary:hover{background:var(--primary-dark)}
+  .btn.ghost{background:var(--card);color:var(--text);border:1px solid var(--border)}
+  .blob{position:absolute;border-radius:50%;background:var(--soft);z-index:-1}
+  .b1{width:520px;height:520px;right:-160px;top:-180px}
+
+
+  /* Sections */
+  section.block{padding:64px 0}
+  .kicker{font-weight:700;color:var(--primary);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
+  h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.6px;line-height:1.15;margin:0 0 12px}
+  .lead{color:var(--muted);font-size:1.1rem;max-width:640px;margin:0 0 34px}
+
+  .grid{display:grid;gap:16px}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:26px}
+  .card .ic{width:46px;height:46px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .card .ic svg{width:24px;height:24px;stroke:var(--primary);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{margin:0 0 6px;font-size:1.12rem}
+  .card p{margin:0;color:var(--muted)}
+
+  /* Products */
+  .prod{display:flex;gap:22px;align-items:center;text-decoration:none;color:inherit;transition:box-shadow .15s,transform .15s}
+  a.prod:hover{box-shadow:0 14px 34px rgba(15,23,42,.08);transform:translateY(-2px)}
+  .prod img{width:84px;height:84px;border-radius:20px;flex-shrink:0}
+  .prod .ph{width:84px;height:84px;border-radius:20px;flex-shrink:0;border:2px dashed #C9D3F5;display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:2rem;font-weight:300}
+  .tag{display:inline-block;margin-top:10px;font-size:.8rem;font-weight:700;color:var(--primary);background:var(--soft);padding:3px 10px;border-radius:999px}
+  .tag.grey{color:var(--muted);background:#EEF0F3}
+
+  /* Dark band */
+  .band{background:var(--navy);color:#fff;border-radius:28px;padding:56px 48px;position:relative;overflow:hidden}
+  .band h2{color:#fff}
+  .band p{color:#B9C0D4;max-width:620px;margin:0 0 28px;font-size:1.1rem}
+  .band .btn.primary{background:#fff;color:var(--navy)}
+  .band::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:var(--primary);right:-40px;bottom:-60px;opacity:.9}
+  @media (max-width:640px){ .band{padding:40px 26px} }
+
+  /* Contact */
+  .contact{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+  @media (max-width:760px){ .contact{grid-template-columns:1fr} }
+  dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 22px;margin:0}
+  dt{color:var(--muted)}
+  dd{margin:0;font-weight:600}
+
+  footer{border-top:1px solid var(--border);margin-top:40px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:26px;padding-bottom:40px;color:var(--muted);font-size:.9rem}
+  footer a{color:var(--muted)}
+  footer a:hover{color:var(--text)}
 </style>
 </head>
 <body>
-<header>
-  <a class="logo" href="/">Kodings<span>.</span></a>
-  <nav><a href="/gloseklar/">Gloseklar</a><a href="#kontakt">Kontakt</a></nav>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/kodings-ikon.png" alt=""><b>Kodings<span>.</span></b></a>
+    <nav>
+      <a href="#tjenester">Tjenester</a>
+      <a href="#produkter">Produkter</a>
+      <a href="#om">Om oss</a>
+      <a class="cta" href="#kontakt">Kontakt oss</a>
+    </nav>
+  </div>
 </header>
 
 <main>
   <section class="hero">
-    <h1>Vi lager apper som gjør læring enklere.</h1>
-    <p>Kodings AS er et lite norsk selskap som utvikler apper for elever, foreldre og lærere – laget for norsk skole og med personvern i fokus.</p>
+    <div class="blob b1"></div>
+    <div class="wrap">
+      <span class="eyebrow">Norsk IT-selskap</span>
+      <h1>Vi bygger digitale løsninger som er <em>enkle å bruke.</em></h1>
+      <p>Kodings AS utvikler apper, nettløsninger og smarte verktøy – for egne produkter og for kunder. Alltid med personvern og brukervennlighet i fokus.</p>
+      <div class="btns">
+        <a class="btn primary" href="#kontakt">Ta kontakt</a>
+        <a class="btn ghost" href="#produkter">Se produktene våre</a>
+      </div>
+    </div>
   </section>
 
-  <a class="card" href="/gloseklar/">
-    <img src="/gloseklar/icon.png" alt="Gloseklar-ikonet">
-    <div>
-      <h2>Gloseklar</h2>
-      <p>Ta bilde av gloselista – og øv med flashkort, spill og prøvemodus til du er prøveklar.</p>
-      <span class="tag">Kommer snart på Google Play</span>
+  <section class="block" id="tjenester">
+    <div class="wrap">
+      <p class="kicker">Tjenester</p>
+      <h2>Dette kan vi hjelpe deg med</h2>
+      <p class="lead">Fra idé til ferdig løsning – vi tar hele jobben, eller den delen du trenger hjelp med.</p>
+      <div class="grid g4">
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+          <h3>Apputvikling</h3>
+          <p>Apper for Android og iOS – fra første skisse til publisering i Google Play og App Store.</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.01M9 6.5h.01"/></svg></div>
+          <h3>Nettsider og webløsninger</h3>
+          <p>Raske, moderne nettsider og webapper som fungerer like godt på mobil som på PC.</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+          <h3>AI og automatisering</h3>
+          <p>Smarte assistenter og automatiske arbeidsflyter som sparer tid i hverdagen.</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 8.5a4.5 4.5 0 0 1-.5 9.5z"/><path d="M12 12v6M9.5 15.5 12 18l2.5-2.5"/></svg></div>
+          <h3>Backend og drift</h3>
+          <p>Databaser, innlogging og skytjenester satt opp trygt – og holdt i gang etterpå.</p>
+        </div>
+      </div>
     </div>
-  </a>
+  </section>
 
-  <h3 id="kontakt">Kontakt</h3>
-  <div class="info">
-    <dl>
-      <dt>Selskap</dt><dd>Kodings AS</dd>
-      <dt>Org.nr.</dt><dd>935 903 815</dd>
-      <dt>E-post</dt><dd><a href="mailto:post@kodings.no">post@kodings.no</a></dd>
-    </dl>
-  </div>
+  <section class="block" id="produkter">
+    <div class="wrap">
+      <p class="kicker">Produkter</p>
+      <h2>Våre egne apper</h2>
+      <p class="lead">Vi lager også egne produkter. Her er det vi har ute – og det som er på vei.</p>
+      <div class="grid g3">
+        <a class="card prod" href="/gloseklar/">
+          <img src="/gloseklar/icon.png" alt="Gloseklar-ikonet">
+          <div>
+            <h3>Gloseklar</h3>
+            <p>Ta bilde av gloselista og øv med flashkort, spill og prøvemodus.</p>
+            <span class="tag">Kommer snart på Google Play</span>
+          </div>
+        </a>
+        <div class="card prod">
+          <div class="ph">+</div>
+          <div>
+            <h3>Flere apper på vei</h3>
+            <p>Vi jobber med nye apper. Følg med her.</p>
+            <span class="tag grey">Under utvikling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="om">
+    <div class="wrap">
+      <p class="kicker">Om oss</p>
+      <h2>Slik jobber vi</h2>
+      <p class="lead">Kodings AS er et lite, uavhengig norsk IT-selskap. Vi holder det enkelt: korte linjer, tydelig kommunikasjon og løsninger som faktisk blir brukt.</p>
+      <div class="grid g3">
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Personvern først</h3>
+          <p>Vi samler inn minst mulig data og følger norske og europeiske regler (GDPR).</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5 11 15l4.5-5"/></svg></div>
+          <h3>Enkelt å bruke</h3>
+          <p>Vi designer for de som faktisk skal bruke løsningen – også de som ikke er teknisk interessert.</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V4h12l-1.5 4L16 12H4"/></svg></div>
+          <h3>Norsk og nært</h3>
+          <p>Norsk selskap, norsk språk og direkte kontakt med de som bygger løsningen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="band">
+        <h2>Har du en idé eller et behov?</h2>
+        <p>Fortell oss kort hva du trenger, så svarer vi med et forslag og et overslag – uforpliktende.</p>
+        <a class="btn primary" href="mailto:post@kodings.no?subject=Forespørsel%20via%20kodings.no">Send oss en e-post</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="kontakt">
+    <div class="wrap">
+      <p class="kicker">Kontakt</p>
+      <h2>Ta kontakt</h2>
+      <p class="lead">Spørsmål om en av appene våre, et prosjekt eller et samarbeid? Send en e-post, så svarer vi så raskt vi kan.</p>
+      <div class="contact">
+        <div class="card">
+          <dl>
+            <dt>Selskap</dt><dd>Kodings AS</dd>
+            <dt>Org.nr.</dt><dd><a href="https://virksomhet.brreg.no/nb/oppslag/enheter/935903815" rel="noopener">935 903 815</a></dd>
+            <dt>E-post</dt><dd><a href="mailto:post@kodings.no">post@kodings.no</a></dd>
+          </dl>
+        </div>
+        <div class="card">
+          <h3>Brukerstøtte for apper</h3>
+          <p>Gjelder det en av appene våre? Skriv hvilken app det gjelder og hva som skjer, gjerne med et skjermbilde.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-  © <span id="y">2026</span> Kodings AS · <a href="/gloseklar/personvern/">Personvern for Gloseklar</a>
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Kodings AS · Org.nr. 935 903 815</span>
+    <span><a href="/gloseklar/">Gloseklar</a> · <a href="/gloseklar/personvern/">Personvern for Gloseklar</a> · <a href="mailto:post@kodings.no">post@kodings.no</a></span>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </footer>
+
 </body>
 </html>

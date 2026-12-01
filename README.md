@@ -4,9 +4,20 @@ Nettsiden til Kodings AS, publisert gratis med GitHub Pages.
 
 | Side | Adresse |
 |---|---|
-| Forside | https://kodings.no/ |
+| Forside (IT-selskap: tjenester, produkter, om oss, kontakt) | https://kodings.no/ |
 | Gloseklar | https://kodings.no/gloseklar/ |
 | Personvern for Gloseklar (brukes i Google Play og i appen) | https://kodings.no/gloseklar/personvern/ |
+
+## Andre filer
+
+| Fil | Hva den gjør |
+|---|---|
+| `kodings-ikon.png`, `favicon.png`, `apple-touch-icon.png` | Kodings-logoen (samme som utviklerikonet i Google Play) |
+| `og-bilde.png` | Forhåndsvisning når lenken deles (Facebook, Messenger, Slack osv.) |
+| `404.html` | Vises hvis noen går til en side som ikke finnes |
+| `robots.txt`, `sitemap.xml` | Hjelper Google å finne sidene. Send inn `https://kodings.no/sitemap.xml` i Search Console. |
+
+Ny app? Legg den i en egen mappe (f.eks. `/nyapp/`), bytt ut kortet «Flere apper på vei» i `index.html`, og legg adressen til i `sitemap.xml`.
 
 ## Oppdatere personvernsiden
 
