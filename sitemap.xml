@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kodings.no/</loc></url>
-  <url><loc>https://kodings.no/gloseklar/</loc></url>
-  <url><loc>https://kodings.no/gloseklar/personvern/</loc></url>
+  <url><loc>https://kodings.no/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://kodings.no/gloseklar/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://kodings.no/gloseklar/personvern/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://kodings.no/personvern/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://kodings.no/informasjonskapsler/</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

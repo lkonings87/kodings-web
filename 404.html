@@ -3,22 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png?v=2" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#161B2D">
 <title>Fant ikke siden – Kodings AS</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.png">
-<style>
-  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#F6F7F9;color:#161B2D;text-align:center;padding:24px}
-  h1{font-size:3.5rem;margin:0;letter-spacing:-1px}
-  h1 span{color:#335CE8}
-  p{color:#5F6878;font-size:1.1rem}
-  a{display:inline-block;margin-top:10px;background:#335CE8;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px}
-</style>
+<style>.nf{min-height:60vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 24px}.nf h1{font-size:4rem;margin:0;letter-spacing:-2px}.nf h1 span{color:var(--primary)}.nf p{color:var(--muted);font-size:1.1rem}</style>
 </head>
 <body>
-  <div>
-    <h1>404<span>.</span></h1>
-    <p>Siden du lette etter finnes ikke.</p>
-    <a href="/">Til forsiden</a>
+<a class="skip" href="#innhold">Hopp til innhold</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Kodings AS – til forsiden"><img src="/kodings-ikon.png" alt=""><b>Kodings<span>.</span></b></a>
+    <button class="menu-btn" aria-label="Meny" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="nav" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+      <a href="/#tjenester">Tjenester</a>
+      <a href="/#prosess">Slik jobber vi</a>
+      <a href="/#produkter">Produkter</a>
+      <a href="/#om">Om oss</a>
+      <a class="cta" href="/#kontakt">Kontakt oss</a>
+    </nav>
   </div>
+</header>
+<main id="innhold" class="nf"><div><h1>404<span>.</span></h1><p>Siden du lette etter finnes ikke.</p><a class="btn primary" href="/">Til forsiden</a></div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="/"><img src="/kodings-ikon.png" alt=""><b>Kodings<span>.</span></b></a>
+        <p class="about">Norsk IT-selskap som utvikler apper, nettløsninger og smarte verktøy – enkle å bruke, med personvern i fokus.</p>
+      </div>
+      <div>
+        <h4>Selskapet</h4>
+        <ul>
+          <li><a href="/#tjenester">Tjenester</a></li>
+          <li><a href="/#prosess">Slik jobber vi</a></li>
+          <li><a href="/#om">Om oss</a></li>
+          <li><a href="/#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produkter</h4>
+        <ul>
+          <li><a href="/gloseklar/">Gloseklar</a></li>
+          <li><a href="/gloseklar/personvern/">Personvern for Gloseklar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Juridisk</h4>
+        <ul>
+          <li><a href="/personvern/">Personvernerklæring</a></li>
+          <li><a href="/informasjonskapsler/">Informasjonskapsler</a></li>
+          <li><a href="https://virksomhet.brreg.no/nb/oppslag/enheter/935903815" rel="noopener">Brønnøysundregistrene</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span class="yr">2026</span> Kodings AS · Org.nr. 935 903 815</span>
+      <span><a href="mailto:post@kodings.no">post@kodings.no</a></span>
+    </div>
+  </div>
+  <script>document.querySelectorAll('.yr').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+</footer>
 </body>
 </html>

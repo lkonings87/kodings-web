@@ -7,12 +7,15 @@ Nettsiden til Kodings AS, publisert gratis med GitHub Pages.
 | Forside (IT-selskap: tjenester, produkter, om oss, kontakt) | https://kodings.no/ |
 | Gloseklar | https://kodings.no/gloseklar/ |
 | Personvern for Gloseklar (brukes i Google Play og i appen) | https://kodings.no/gloseklar/personvern/ |
+| Personvernerklæring for Kodings AS (GDPR) | https://kodings.no/personvern/ |
+| Informasjonskapsler | https://kodings.no/informasjonskapsler/ |
 
 ## Andre filer
 
 | Fil | Hva den gjør |
 |---|---|
-| `kodings-ikon.png`, `favicon.png`, `apple-touch-icon.png` | Kodings-logoen (samme som utviklerikonet i Google Play) |
+| `assets/site.css` | Felles stil for alle Kodings-sidene |
+| `kodings-ikon.png`, `favicon.png`, `favicon.ico`, `apple-touch-icon.png` | Kodings-logoen (samme som utviklerikonet i Google Play) |
 | `og-bilde.png` | Forhåndsvisning når lenken deles (Facebook, Messenger, Slack osv.) |
 | `404.html` | Vises hvis noen går til en side som ikke finnes |
 | `robots.txt`, `sitemap.xml` | Hjelper Google å finne sidene. Send inn `https://kodings.no/sitemap.xml` i Search Console. |
