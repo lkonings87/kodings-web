@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kodings AS – apper for læring</title>
+<meta name="description" content="Kodings AS lager apper som gjør læring enklere og morsommere. Utvikler av Gloseklar.">
+<link rel="icon" href="/favicon.png">
+<style>
+  :root { --bg:#F6F7F9; --card:#fff; --text:#111827; --muted:#6B7280; --primary:#2F5BEA; --border:#E5E7EB; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header, main, footer { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { display:flex; align-items:center; justify-content:space-between; padding-top:22px; }
+  .logo { font-weight:900; font-size:1.25rem; letter-spacing:-.3px; color:var(--text); text-decoration:none; }
+  .logo span { color:var(--primary); }
+  nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-weight:600; }
+  nav a:hover { color:var(--primary); }
+  .hero { padding: 64px 0 36px; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height:1.15; margin:0 0 12px; letter-spacing:-.5px; }
+  .hero p { font-size:1.15rem; color:var(--muted); max-width: 620px; margin:0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; display:flex; gap:20px; align-items:center; text-decoration:none; color:inherit; transition: box-shadow .15s, transform .15s; }
+  .card:hover { box-shadow:0 10px 30px rgba(15,23,42,.08); transform: translateY(-2px); }
+  .card img { width:84px; height:84px; border-radius:20px; flex-shrink:0; }
+  .card h2 { margin:0 0 4px; font-size:1.35rem; }
+  .card p { margin:0; color:var(--muted); }
+  .tag { display:inline-block; margin-top:8px; font-size:.85rem; font-weight:700; color:var(--primary); background:#E8EEFD; padding:3px 10px; border-radius:999px; }
+  h3 { margin: 44px 0 10px; font-size:1.1rem; }
+  .info { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:20px 24px; }
+  .info dl { display:grid; grid-template-columns: max-content 1fr; gap:6px 18px; margin:0; }
+  .info dt { color:var(--muted); }
+  .info dd { margin:0; font-weight:600; }
+  a { color:var(--primary); }
+  footer { color:var(--muted); font-size:.9rem; padding-top:48px; padding-bottom:40px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/">Kodings<span>.</span></a>
+  <nav><a href="/gloseklar/">Gloseklar</a><a href="#kontakt">Kontakt</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Vi lager apper som gjør læring enklere.</h1>
+    <p>Kodings AS er et lite norsk selskap som utvikler apper for elever, foreldre og lærere – laget for norsk skole og med personvern i fokus.</p>
+  </section>
+
+  <a class="card" href="/gloseklar/">
+    <img src="/gloseklar/icon.png" alt="Gloseklar-ikonet">
+    <div>
+      <h2>Gloseklar</h2>
+      <p>Ta bilde av gloselista – og øv med flashkort, spill og prøvemodus til du er prøveklar.</p>
+      <span class="tag">Kommer snart på Google Play</span>
+    </div>
+  </a>
+
+  <h3 id="kontakt">Kontakt</h3>
+  <div class="info">
+    <dl>
+      <dt>Selskap</dt><dd>Kodings AS</dd>
+      <dt>Org.nr.</dt><dd>935 903 815</dd>
+      <dt>E-post</dt><dd><a href="mailto:post@kodings.no">post@kodings.no</a></dd>
+    </dl>
+  </div>
+</main>
+
+<footer>
+  © <span id="y">2026</span> Kodings AS · <a href="/gloseklar/personvern/">Personvern for Gloseklar</a>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</footer>
+</body>
+</html>
