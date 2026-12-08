@@ -4,8 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gloseklar – øv på gloser til prøven</title>
-<meta name="description" content="Ta bilde av gloselista og øv med flashkort, spill og prøvemodus. Gloseklar er laget for norsk skole.">
+<meta name="description" content="Ta bilde av gloselista og øv med flashkort, spill og prøvemodus. Gloseklar er laget for norsk skole – gratis på Google Play.">
 <link rel="icon" href="/gloseklar/icon.png">
+<link rel="canonical" href="https://kodings.no/gloseklar/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gloseklar – øv på gloser til prøven">
+<meta property="og:description" content="Ta bilde av gloselista og øv med flashkort, spill og prøvemodus. Gratis på Google Play.">
+<meta property="og:url" content="https://kodings.no/gloseklar/">
+<meta property="og:image" content="https://kodings.no/gloseklar/icon.png">
+<meta property="og:locale" content="nb_NO">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Gloseklar – øv på gloser", "operatingSystem": "Android", "applicationCategory": "EducationalApplication", "url": "https://kodings.no/gloseklar/", "downloadUrl": "https://play.google.com/store/apps/details?id=no.kodings.gloseklar", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "NOK"}, "publisher": {"@type": "Organization", "name": "Kodings AS", "url": "https://kodings.no/"}}</script>
 <style>
   :root { --bg:#F3EFFF; --card:#fff; --text:#1E1B4B; --muted:#6B6A8A; --primary:#6C3BFF; --sun:#FFC83D; --border:#E4DEFA; }
   * { box-sizing:border-box; }
@@ -17,7 +25,14 @@
   .hero img { width:120px; height:120px; border-radius:28px; box-shadow:0 12px 30px rgba(59,31,153,.18); }
   .hero h1 { margin:0; font-size: clamp(2.2rem, 6vw, 3.2rem); letter-spacing:-.5px; }
   .hero p { margin:6px 0 0; font-size:1.15rem; color:var(--muted); max-width:520px; }
-  .badge { display:inline-block; margin-top:14px; background:var(--text); color:#fff; padding:10px 18px; border-radius:14px; font-weight:800; }
+  .play { display:inline-flex; align-items:center; gap:10px; margin-top:16px; background:var(--text); color:#fff; padding:12px 20px; border-radius:14px; font-weight:800; text-decoration:none; box-shadow:0 10px 24px rgba(30,27,75,.22); transition:transform .15s, box-shadow .15s; }
+  .play:hover { transform:translateY(-1px); box-shadow:0 14px 30px rgba(30,27,75,.28); }
+  .play svg { width:22px; height:22px; flex-shrink:0; }
+  .play small { display:block; font-weight:600; font-size:.75rem; opacity:.8; line-height:1.1; }
+  .play span { line-height:1.15; font-size:1.05rem; }
+  .cta { margin-top:28px; text-align:center; background:var(--card); border:1px solid var(--border); border-radius:22px; padding:28px 22px; }
+  .cta h2 { margin:0 0 4px; font-size:1.3rem; }
+  .cta p { margin:0; color:var(--muted); }
   .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:14px; margin-top:12px; }
   .f { background:var(--card); border:1px solid var(--border); border-radius:22px; padding:20px; }
   .f .i { font-size:1.8rem; }
@@ -38,7 +53,10 @@
     <div>
       <h1>Gloseklar</h1>
       <p>Ta bilde av gloselista – og bli klar til prøven med flashkort, spill og prøvemodus.</p>
-      <span class="badge">Kommer snart på Google Play</span>
+      <a class="play" href="https://play.google.com/store/apps/details?id=no.kodings.gloseklar" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span><small>Last ned gratis på</small>Google Play</span>
+      </a>
     </div>
   </section>
 
@@ -55,6 +73,15 @@
     <h2>🔒 Trygt for barn og unge</h2>
     <p>Gloselistene lagres bare på telefonen. Vi spør ikke om navn, e-post eller telefonnummer. Barn under 13 velger ferdiglagde kallenavn, og ingen under 18 får personlig tilpasset reklame.
     <a href="/gloseklar/personvern/">Les personvernerklæringen</a>.</p>
+  </div>
+
+  <div class="cta">
+    <h2>Klar for neste gloseprøve?</h2>
+    <p>Gloseklar er gratis for Android.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=no.kodings.gloseklar" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span><small>Last ned gratis på</small>Google Play</span>
+      </a>
   </div>
 </main>
 
