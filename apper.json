@@ -1,0 +1,53 @@
+{
+  "_info": "Listen for «Flere Klar-apper» i appene. Bare no.kodings.*-pakker godtas. Appene henter den maks én gang i døgnet.",
+  "apper": [
+    {
+      "id": "gloseklar",
+      "navn": "Gloseklar",
+      "tekst": "Øv på gloser",
+      "pakke": "no.kodings.gloseklar"
+    },
+    {
+      "id": "staveklar",
+      "navn": "Staveklar",
+      "tekst": "Ukeord og diktat",
+      "pakke": "no.kodings.staveklar"
+    },
+    {
+      "id": "regneklar",
+      "navn": "Regneklar",
+      "tekst": "Gangetabell og regning",
+      "pakke": "no.kodings.regneklar"
+    },
+    {
+      "id": "leseklar",
+      "navn": "Leseklar",
+      "tekst": "Lær å lese",
+      "pakke": "no.kodings.leseklar"
+    },
+    {
+      "id": "klokkeklar",
+      "navn": "Klokkeklar",
+      "tekst": "Lær klokka",
+      "pakke": "no.kodings.klokkeklar"
+    },
+    {
+      "id": "kartklar",
+      "navn": "Kartklar",
+      "tekst": "Fylker og land",
+      "pakke": "no.kodings.kartklar"
+    },
+    {
+      "id": "proveklar",
+      "navn": "Prøveklar",
+      "tekst": "Øv til prøven",
+      "pakke": "no.kodings.proveklar"
+    },
+    {
+      "id": "fremforingsklar",
+      "navn": "Fremføringsklar",
+      "tekst": "Øv på fremføring",
+      "pakke": "no.kodings.fremforingsklar"
+    }
+  ]
+}
